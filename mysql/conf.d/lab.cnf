@@ -1,0 +1,24 @@
+[mysqld]
+
+# 文字コード
+character-set-server=utf8mb4
+collation-server=utf8mb4_0900_ai_ci
+
+# 内部状態の観測
+performance_schema=ON
+
+# メモリ管理
+innodb_buffer_pool_size=128M
+
+# テーブルスペース
+innodb_file_per_table=ON
+
+# バッファプールの保存・復元
+innodb_buffer_pool_dump_at_shutdown=OFF
+innodb_buffer_pool_load_at_startup=OFF
+
+# トランザクションの永続化
+innodb_flush_log_at_trx_commit=1
+
+# トランザクション分離レベル
+transaction_isolation=REPEATABLE-READ
